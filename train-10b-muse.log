@@ -1,0 +1,232 @@
+training EMD k-means centroids (12 buckets, 30000 samples/street)...
+centroids trained in 7.1s
+training 6-max, 10000000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:07:13-05:00 starting chunk: total=0, this=25000000
+training EMD k-means centroids (12 buckets, 30000 samples/street)...
+centroids trained in 7.4s
+training 6-max, 25000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:12:50-05:00 chunk exited rc=137
+2026-12-19T18:13:50-05:00 starting chunk: total=0, this=25000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 1250000 iterations, 14585833 infosets
+training 6-max, 25000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:16:56-05:00 chunk exited rc=137
+2026-12-19T18:17:23-05:00 starting chunk: total=0, this=2000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 1250000 iterations, 14585833 infosets
+training 6-max, 2000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:19:20-05:00 chunk exited rc=137
+2026-12-19T18:20:20-05:00 starting chunk: total=0, this=2000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 1550000 iterations, 16411388 infosets
+training 6-max, 2000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:20:55-05:00 chunk exited rc=137
+2026-12-19T18:21:55-05:00 starting chunk: total=0, this=2000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 1550000 iterations, 16411388 infosets
+training 6-max, 2000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:22:29-05:00 chunk exited rc=137
+2026-12-19T18:23:29-05:00 starting chunk: total=0, this=2000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 1550000 iterations, 16411388 infosets
+training 6-max, 2000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-19T18:24:06-05:00 chunk exited rc=137
+2026-12-19T23:30:15+00:00 loop restarted after streaming-checkpoint fix (was OOM-looping at 1.55M)
+2026-12-19T23:30:15+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 2050000 iterations, 18942335 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+checkpoint saved: 2300000 iterations, 20052437 infosets
+checkpoint saved: 2550000 iterations, 21090529 infosets
+2026-12-20T00:25:47+00:00 loop restarted by evening check (no process running; checkpoint at 2.55M)
+2026-12-20T00:25:47+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 2550000 iterations, 21090529 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+checkpoint saved: 2800000 iterations, 22079744 infosets
+checkpoint saved: 3050000 iterations, 23028336 infosets
+checkpoint saved: 3300000 iterations, 23939359 infosets
+checkpoint saved: 3550000 iterations, 24793099 infosets
+checkpoint saved: 3800000 iterations, 25600098 infosets
+checkpoint saved: 4050000 iterations, 26388694 infosets
+checkpoint saved: 4300000 iterations, 27154740 infosets
+checkpoint saved: 4550000 iterations, 27898531 infosets
+checkpoint saved: 4800000 iterations, 28615991 infosets
+checkpoint saved: 5050000 iterations, 29319270 infosets
+2026-12-20T00:32:12+00:00 chunk exited rc=137
+2026-12-20T00:33:12+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:33:37+00:00 chunk exited rc=137
+2026-12-20T00:34:37+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:34:53+00:00 chunk exited rc=137
+2026-12-20T00:35:53+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:36:18+00:00 chunk exited rc=137
+2026-12-20T00:37:18+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:37:34+00:00 chunk exited rc=137
+2026-12-20T00:38:34+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:38:58+00:00 chunk exited rc=137
+2026-12-20T00:39:58+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:40:22+00:00 chunk exited rc=137
+2026-12-20T00:41:22+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:41:45+00:00 chunk exited rc=137
+2026-12-20T00:42:45+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:43:01+00:00 chunk exited rc=137
+2026-12-20T00:44:01+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:44:22+00:00 chunk exited rc=137
+2026-12-20T00:45:22+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:45:47+00:00 chunk exited rc=137
+2026-12-20T00:46:47+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:47:02+00:00 chunk exited rc=137
+2026-12-20T00:48:02+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:48:25+00:00 chunk exited rc=137
+2026-12-20T00:49:25+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:49:41+00:00 chunk exited rc=137
+2026-12-20T00:50:41+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:50:59+00:00 chunk exited rc=137
+2026-12-20T00:51:59+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:52:23+00:00 chunk exited rc=137
+2026-12-20T00:53:23+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:53:49+00:00 chunk exited rc=137
+2026-12-20T00:54:49+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:55:24+00:00 chunk exited rc=137
+2026-12-20T00:56:24+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:56:40+00:00 chunk exited rc=137
+2026-12-20T00:57:40+00:00 starting chunk: total=0, this=50000000
+2026-12-20T00:57:55+00:00 chunk exited rc=137
+2026-12-20T00:58:55+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T00:59:18+00:00 chunk exited rc=137
+2026-12-20T01:00:18+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:00:42+00:00 chunk exited rc=137
+2026-12-20T01:01:42+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:02:06+00:00 chunk exited rc=137
+2026-12-20T01:03:06+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:03:30+00:00 chunk exited rc=137
+2026-12-20T01:04:30+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:04:48+00:00 chunk exited rc=137
+2026-12-20T01:05:48+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:06:05+00:00 chunk exited rc=137
+2026-12-20T01:07:05+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:07:22+00:00 chunk exited rc=137
+2026-12-20T01:08:22+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:08:48+00:00 chunk exited rc=137
+2026-12-20T01:09:48+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:10:12+00:00 chunk exited rc=137
+2026-12-20T01:11:12+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:11:38+00:00 chunk exited rc=137
+2026-12-20T01:12:38+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:12:55+00:00 chunk exited rc=137
+2026-12-20T01:13:55+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:14:19+00:00 chunk exited rc=137
+2026-12-20T01:15:19+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:15:45+00:00 chunk exited rc=137
+2026-12-20T01:16:45+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:17:07+00:00 chunk exited rc=137
+2026-12-20T01:18:07+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:18:30+00:00 chunk exited rc=137
+2026-12-20T01:19:30+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:19:59+00:00 chunk exited rc=137
+2026-12-20T01:20:59+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:21:15+00:00 chunk exited rc=137
+2026-12-20T01:22:15+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:22:39+00:00 chunk exited rc=137
+2026-12-20T01:23:39+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:24:05+00:00 chunk exited rc=137
+2026-12-20T01:25:05+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:25:27+00:00 chunk exited rc=137
+2026-12-20T01:26:27+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:26:44+00:00 chunk exited rc=137
+2026-12-20T01:27:44+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:28:06+00:00 chunk exited rc=137
+2026-12-20T01:29:06+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:29:30+00:00 chunk exited rc=137
+2026-12-20T01:30:30+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:31:02+00:00 chunk exited rc=137
+2026-12-20T01:32:02+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:32:26+00:00 chunk exited rc=137
+2026-12-20T01:33:26+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:33:42+00:00 chunk exited rc=137
+2026-12-20T01:34:42+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:35:05+00:00 chunk exited rc=137
+2026-12-20T01:36:05+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:36:28+00:00 chunk exited rc=137
+2026-12-20T01:37:28+00:00 starting chunk: total=0, this=50000000
+2026-12-20T01:37:44+00:00 chunk exited rc=137
+2026-12-20T01:38:44+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:39:07+00:00 chunk exited rc=137
+2026-12-20T01:40:07+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:40:30+00:00 chunk exited rc=137
+2026-12-20T01:41:30+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:41:54+00:00 chunk exited rc=137
+2026-12-20T01:42:54+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:43:16+00:00 chunk exited rc=137
+2026-12-20T01:44:16+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
+2026-12-20T01:44:40+00:00 chunk exited rc=137
+2026-12-20T01:45:40+00:00 starting chunk: total=0, this=50000000
+resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
+training 6-max, 50000000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0
