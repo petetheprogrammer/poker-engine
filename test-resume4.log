@@ -1,2 +1,0 @@
-resumed from /home/hatch/workspace/poker/checkpoint-6max-10b.bin: 5050000 iterations, 29319270 infosets
-training 6-max, 50000 iterations, menu Pluribus, pruning pluribus, vr baselines off, snapshot avg off, multiway focus 0

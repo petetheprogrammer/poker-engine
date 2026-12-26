@@ -72,6 +72,6 @@ Run `cargo run --release --locked -- --help` for all commands or append `--help`
 
 ## Reproducibility
 
-Record the commit, player count, stack size, abstraction settings, training seed, and evaluation seed when comparing runs. Training costs grow with the number of players, abstraction settings, and traversal budget. Generate blueprint and checkpoint files locally, and supply any replay dataset separately.
+Record the commit, player count, stack size, abstraction settings, training seed, and evaluation seed when comparing runs. Training costs grow with the number of players, abstraction settings, and traversal budget. Generate blueprint and checkpoint files locally, and supply any replay dataset separately. Git ignores default checkpoint files and generated run logs.
 
 The Cargo package metadata declares the MIT license. See [`Cargo.toml`](Cargo.toml).
